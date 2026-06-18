@@ -335,14 +335,31 @@ accurate and fair-price service Estimate.</h3>
 
 </div>
 
+<div class="detailsParent">
 
-<div class="bookingFormParent">
-
-<div class="bookingCard">
+<div class="detailsCard">
 <h1>Choose Our Excellent Services</h1>
 <h2>Call to book: 000000000</h2>
 <h2>Woking Hours:09:00-18:00(Mon-Sat)</h2>
+
 </div>
+
+<div class="detailsCard">
+<h1>Our working Hours</h1>
+<h2>Call to book: 000000000</h2>
+<h2>Woking Hours:09:00-18:00(Mon-Sat)</h2>
+
+</div>
+
+<div class="detailsCard">
+<h1>Choose Our Excellent Services</h1>
+<h2>Mon-Sat: 09:1700</h2>
+<h2>Woking Hours:09:00-18:00(Mon-Sat)</h2>
+
+</div>
+
+</div>
+<div class="bookingFormParent">
 
 <div class="bookingCard">
     
@@ -385,38 +402,66 @@ accurate and fair-price service Estimate.</h3>
 
 <div class="footer">
 <ul>
-    <h2>Our Address</h2>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
+    <h3>Our Address</h3>
+   <li>5687</li>
+   <li>Jadan Smith Avenue</li>
+   <li>Middelburg</li>
+   <li>Mpumalanga</li>
+   <li>1050</li>
 </ul>
 </div>
 
 <div class="footer">
 <ul> 
-    <h2>Opening Hours</h2>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
+    <h3>Opening Hours</h3>
+    <li>Mon: 09-17:00 </li>
+    <li>Tues: 09-17:00 </li>
+    <li>Wed: 09-17:00 </li>
+    <li>Thurs: 09-17:00 </li>
+    <li>Fri: 09-17:00 </li>
+   
+
+
 </ul>
 </div>
 
 <div class="footer">
 <ul>
-    <h2>Social Media</h2>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
-   <li>24/7 Available to Service</li>
+    <h3>Social Media</h3>
+   <a href=""><li>Facebook</li></a>
+  <a href=""><li>Tik Tok</li></a>
+   <a href=""><li>Instagram</li></a>
+   <a href=""><li>Twitter</li></a>
+   <a href=""><li>Linkedin</li></a>
 </ul>
 </div>
 
 
 </div>
+
+<script >
+document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.getElementById("hamburger");
+    const navbar = document.querySelector(".navbar");
+
+    hamburger.addEventListener("click", function () {
+        navbar.classList.toggle("show");
+        hamburger.textContent = navbar.classList.contains("show") ? "✖" : "☰";
+    });
+});
+
+const elements = document.querySelectorAll('.image');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+elements.forEach(el => observer.observe(el));
+
+</script>
 </body>
 </html>
