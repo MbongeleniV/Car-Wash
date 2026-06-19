@@ -265,9 +265,9 @@ accurate and fair-price service Estimate.</h3>
 <div class="QnA">
     <h2>Frequently asked questions:</h2>
 <details>
-    <summary>Can my employer see my report?</summary>
+    <summary>How much is to wash a car?</summary>
       <div class="reviews">
-    <p>No</p>
+    <p>Prices differ according to packages.</p>
     </div>
 </details>
 <p>
@@ -423,8 +423,6 @@ accurate and fair-price service Estimate.</h3>
     <li>Thurs: 09-17:00 </li>
     <li>Fri: 09-17:00 </li>
    
-
-
 </ul>
 </div>
 
@@ -439,9 +437,16 @@ accurate and fair-price service Estimate.</h3>
 </ul>
 </div>
 
-
 </div>
-
+<hr>
+<div class="signatureParent">
+<div class="signature">
+<!--<h3>Created by Sibande Tech Systems</h3>-->
+</div>
+<div class="signature">
+<img src="images/MY COMPANY LOGO.png">
+</div>
+</div>
 <script >
 document.addEventListener("DOMContentLoaded", function () {
     const hamburger = document.getElementById("hamburger");
@@ -453,7 +458,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
-const elements = document.querySelectorAll('.image');
+const elements = document.querySelectorAll('.serviceCard');
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -464,6 +469,68 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 elements.forEach(el => observer.observe(el));
+////
+const elements2 = document.querySelectorAll('.missionParent');
+
+const observer2 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show2');
+        }
+    });
+});
+
+elements2.forEach(el => observer2.observe(el));
+///
+const elements3 = document.querySelectorAll('.packagesContainers');
+
+const observer3 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show3');
+        }
+    });
+});
+
+elements3.forEach(el => observer3.observe(el));
+////
+const elements4 = document.querySelectorAll('.howCards');
+
+const observer4 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show4');
+        }
+    });
+});
+
+elements4.forEach(el => observer4.observe(el));
+////
+const elements5 = document.querySelectorAll('.detailsCard');
+
+const observer5 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show5');
+        }
+    });
+});
+
+elements5.forEach(el => observer5.observe(el));
+//
+const elements6 = document.querySelectorAll('.login-container');
+
+const observer6 = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show6');
+        }
+    });
+});
+
+elements6.forEach(el => observer6.observe(el));
+
+
 
 </script>
 </body>

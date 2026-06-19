@@ -44,7 +44,7 @@
         display: block;
        
         width:90%;
-        background-color:rgba(24, 239, 102, 0.289);
+        background-color:rgba(24, 239, 103, 0.705);
         position: absolute; 
         top: 110px;
         left: 50%;
@@ -259,14 +259,24 @@
 
 }
 
+/*code for before the user sees the section*/
+.serviceCard{opacity: 0;
+            transform: translateY(50px);
+            transition: 1.5s ease;
+          
+}
+/*code for After the user sees the section*/
+.show{ opacity: 1;
+        transform: translateY(0);
+         
+}
+
 .ServicesParent {flex-wrap: wrap;
                  display: flex;
                   gap:30px;
                  justify-self: center;
-               
                  padding-top: 70px;
-                 padding-bottom: 70px;
-             
+                 padding-bottom: 70px;          
 
 }
 .missionParent{background-color: rgba(106, 200, 106, 0.805);
@@ -278,8 +288,22 @@
                border-radius: 15px;
                box-shadow: 1px 2px 2px;
                margin-bottom: 90px;
-                /* padding: 100px;*/
+               transition: 0.5s;
                
+}
+.missionParent{opacity: 0;
+              transform: translateY(50px);
+              transition: 1.6s ease;
+
+}
+/*code for After the user sees the section*/
+.show2{ opacity: 1;
+        transform: translateY(0);
+         
+}
+
+.missionParent:hover{transform: translateY(10px);
+
 }
 .mission li,.vision li,.values li{list-style-type: none;
                                   padding:10px
@@ -298,7 +322,6 @@
                     border-radius: 10px;
                     background-color: rgba(0, 128, 0, 0.201);
                     background-color: rgba(0, 128, 0, 0.400);
-
                     width:100%;
                     padding-bottom: 100px;
                     padding-top:100px;
@@ -312,7 +335,25 @@
                      height:450px;
                      display: block;
                      margin: auto;
+                     transition: 1s;
                     
+}
+.packagesContainers{opacity: 0;
+                   transform: translateY(50px);
+                   transition: 1.6s ease;
+
+}
+.show3{ opacity: 1;
+        transform: translateY(0);
+         
+}
+
+
+
+
+.packagesContainers:hover{transform:translateY(10px);
+                          box-shadow: 3px -2px 4px  rgb(245, 244, 242);
+
 }
 .packagesContainers button{border-radius: 15px;
                            height:40px;
@@ -320,7 +361,6 @@
                            display: block;
                            background-color: rgba(0, 128, 0, 0.741);
                         
-
 }
 .packagesContainers h1{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
                        text-align: center;
@@ -357,8 +397,21 @@
           display: block;
           margin:auto;
           box-shadow: 2px 2px 4px wheat;
+          transition: 1s;
 
- 
+
+}
+.howCards{opacity: 0;
+                   transform: translateX(50px);
+                   transition: 1.6s ease;
+
+}
+.show4{opacity: 1;
+        transform: translateY(0);
+
+}
+.howCards:hover{transform: scale(1.1);
+
 }
 .howCards img{margin: auto;
               display: block;
@@ -386,11 +439,8 @@
                    height: 440px;
                    width:70%;
                    
-                   /* width: 360px;*/
-         
     }
 }
-
 
 details {
     margin-bottom: 15px;
@@ -418,7 +468,6 @@ details[open] div {
 }
  summary:hover{text-decoration: underline;
                     
-
 }
 .QnA{justify-self: center;
 
@@ -480,11 +529,21 @@ details[open] div {
                  border: 1px solid;
                  padding:30px;
                  border-radius: 20px ;
-                 
                  box-shadow: -5px 5px 10px;
                  background-color: rgba(54, 182, 133, 0.46);
                  align-items: center;
 }
+.login-container{opacity: 0;
+       transform: translateY(50px);
+        transform: scale(0.5);
+       transition: 1.6s ease;
+       
+}
+.show6{opacity: 1;
+        transform: translateY(0);
+          transform: scale(1);
+}
+
 
 @media (max-width:768px ){
       .login-container{ max-width: 300px;
@@ -556,7 +615,6 @@ label:focus{ margin-top: -15pxpx;
             display: block;
             margin: auto;
           
-
 }
 .detailsParent{display: flex;
                flex-wrap: wrap;
@@ -569,11 +627,22 @@ label:focus{ margin-top: -15pxpx;
              
             
 }
+
 .detailsCard{border: 1px solid white;
              padding: 15px;
              border-radius: 15px;
              background-color: rgb(132, 186, 132);
             
+}
+.detailsCard{opacity: 0;
+            transform: translateX(-50px);
+            transition: 1.6s ease;
+
+}
+
+.show5{opacity: 1;
+        transform: translateY(0);
+  
 }
 
 /*footer code*/
@@ -613,13 +682,26 @@ label:focus{ margin-top: -15pxpx;
 
 }
 body{background-color: rgb(185, 178, 178);
+     overflow-x: hidden;
 }
 @media (max-width: 569px) {
     .footerParent { display: inline-block;
                     flex-wrap: nowrap;
-                  
-                   /*justify-items: center;*/
-             
-        
+                   
     }
+}
+hr{border: 3px solid;
+
+}
+.signature{font-family: Arial, Helvetica, sans-serif;
+           color: rgba(0, 0, 0, 0.44);
+           
+}
+.signature img{width:300px;
+                height:200px;
+            
+}  
+
+.signatureParent{display: block;
+                
 }
