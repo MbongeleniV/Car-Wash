@@ -280,7 +280,7 @@
                justify-self: center;
                display: flex;
                margin-top: 30px;
-               padding: 50px;
+               padding: 5px;
               /* gap:70px;*/
                border-radius: 15px;
                box-shadow: 1px 2px 2px;
@@ -288,10 +288,13 @@
                transition: 0.5s;
                
 }
+.missionParent h2{color: rgb(7, 117, 13);
+
+}
 .missionParent{opacity: 0;
               transform: translateY(50px);
               transition: 1.6s ease;
-
+              flex-wrap: wrap;
 }
 /*code for After the user sees the section*/
 .show2{ opacity: 1;
@@ -302,10 +305,15 @@
 .missionParent:hover{transform: translateY(10px);
 
 }
-.mission li,.vision li,.values li{list-style-type: none;
+.mission li,.vision li,.values li{list-style-type:disc;
+                                  
                                   padding:10px
 }
-.mission ul,.vision ul,.values ul{padding:0px
+.mission ul,.vision ul,.values ul{padding:20px;
+                                    
+}
+.mission,.vision,.values{display: block;
+         margin: auto;
 
 }
 
