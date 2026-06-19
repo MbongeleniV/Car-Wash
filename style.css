@@ -116,6 +116,7 @@
 
 .logo img{width:170px;
           filter: saturate(2);
+          margin-left:-50px
 
 }
 .heroImage img{margin-top: -50px;
