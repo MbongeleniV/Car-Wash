@@ -124,7 +124,7 @@
               width:99%;
             
 }
-.salonHeroImage{position: relative;
+.HeroImage{position: relative;
                 width: 100%;
 }
 .textOverlay{position:absolute;
@@ -741,6 +741,10 @@ hr{border: 3px solid;
 .signatureParent{display: block;
                 
 }
+.threeVideosHeading h2{font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                       color:aliceblue;
+                       text-align: center;
+}
 .videoParent{display: flex;
              justify-content: center;
              gap:20px;
@@ -749,8 +753,8 @@ hr{border: 3px solid;
 
 }
 .videos{border:5px solid rgba(252, 254, 252, 0.66);
-       padding: 1px;
-       border-radius: 10px;
+        padding: 1px;
+        border-radius: 10px;
         
 
 }
@@ -767,4 +771,12 @@ hr{border: 3px solid;
                display: block;
                margin: auto; 
                margin-bottom: 50px;
+}
+.heroVid video{height: 500px;
+               width:100%;
+               object-fit: cover;
+               display: block;
+               margin: auto; 
+               margin-bottom: 50px;
+
 }
