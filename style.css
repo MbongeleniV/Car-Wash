@@ -9,8 +9,6 @@
     
 }
 
-
-
 .navContainer{justify-content: space-between;
               display: flex;
                margin-left:40px;
@@ -79,7 +77,7 @@
     .navbar.show {
         display: block;
         
-        background-color:rgba(51, 53, 52, 0.705);
+        background-color:rgb(65, 139, 49);
         position: absolute; 
         top: 110px;
        
