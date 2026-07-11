@@ -9,67 +9,7 @@
     
 }
 
-/* DESKTOP */
-@media (min-width: 769px) {
-    .hamburger {
-        display: none;
-    }
-}
 
-/* MOBILE */
-@media (max-width: 990px) {
-
-    /* hide navbar by default */
-    .navbar {
-        display: none;
-       
-    }
-
-    /* show hamburger */
-    .hamburger {
-        display: block;
-        position: absolute;
-        top: 30px; /* adjust if needed */
-        left: 90%;
-        transform: translateX(-100%);
-        color:rgb(35, 36, 36);
-        margin-top: -15px;
-        z-index: 1000;
-         top:22px;
-        position: fixed;
-    }
-
-    /* mobile menu */
-    .navbar.show {
-        display: block;
-        width:90%;
-        background-color:rgba(51, 53, 52, 0.705);
-        position: absolute; 
-        top: 110px;
-        left: 50%;
-        transform: translateX(-50%);
-        border-radius: 5px;
-        border:1px solid rgba(255, 255, 255, 0.521);
-        /*border: 3px solid rgba(93, 87, 87, 0.303);*/
-       backdrop-filter: blur(7px) ;
-        transition:2s;
-       z-index: 9999;
-        
-    }
-   
-    .navbar ul li {
-        display: block;
-        margin: 12px 0;
-       
-         
-    }
-
-    .navbar  ul li a:hover{/* background-color: rgba(137, 43, 226, 0.155);*/
-                            
-   }
-
-
-}
 
 .navContainer{justify-content: space-between;
               display: flex;
@@ -103,6 +43,80 @@
 }
 .navbar a:hover{color: rgba(225, 233, 225, 0.214);
                
+}
+
+/* DESKTOP */
+@media (min-width: 769px) {
+    .hamburger {
+        display: none;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 990px) {
+
+    /* hide navbar by default */
+    .navbar {
+        display: none;
+       
+    }
+
+    /* show hamburger */
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 30px; /* adjust if needed */
+        left: 90%;
+        transform: translateX(-100%);
+        color:rgb(35, 36, 36);
+        margin-top: -15px;
+        z-index: 1000;
+         top:22px;
+        position: fixed;
+    }
+
+    /* mobile menu */
+    .navbar.show {
+        display: block;
+        
+        background-color:rgba(51, 53, 52, 0.705);
+        position: absolute; 
+        top: 110px;
+       
+        right:5px;
+        border-radius: 5px;
+        border:1px solid rgba(255, 255, 255, 0.521);
+        /*border: 3px solid rgba(93, 87, 87, 0.303);*/
+       backdrop-filter: blur(7px) ;
+        transition:2s;
+       z-index: 9999;
+        text-align: center;
+       
+        
+    }
+   
+    .navbar ul li {
+                   display: block;
+                    margin: 40px 0;
+                    border: 1px solid rgba(0, 0, 0, 0.585);
+                    border-radius: 5px;
+                    padding: 10px;
+                    background-color: rgba(127, 255, 212, 0.412);
+       
+         
+    }
+
+    .navbar  ul li a:hover{/* background-color: rgba(137, 43, 226, 0.155);*/
+                            
+   }
+   .navbar ul{list-style:none;
+          justify-content: center;
+          display: block;
+          padding: 0px;
+          flex-wrap: wrap;
+}
+
+
 }
 
 .stick{top:-50px;
