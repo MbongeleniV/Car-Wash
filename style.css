@@ -210,8 +210,9 @@
            box-shadow: 2px 3px 4px rgba(55, 198, 55, 0.429);
            padding: 20px 0;
           
-
 }
+
+
 .wrapper{display: grid;
         grid-auto-flow: column;
         grid-auto-columns: 16rem;
@@ -230,6 +231,16 @@
     to{transform: translateX(calc(-10 * (16rem - 1rem)));
 
     }
+}
+@media (max-width:780px) {
+.wrapper img{ width:300px
+
+      }
+.wrapper {gap: 80px;
+
+}
+
+      
 }
 
 .serviceCard img {width:300px;
@@ -555,6 +566,20 @@ details[open] div {
                    margin-top: 50px;
                    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+.whatsappParent h2{text-align: center;
+                   margin-top: 50px;
+                   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.whatsappParent img{width:70px;
+                    display: block;
+                    margin: auto;
+                    transition: 1s;
+}
+.whatsappParent img:hover{transform:scale(1.1);
+                          cursor:pointer;
+}   
+
 
 
 .login-container{justify-self: center;
@@ -765,7 +790,7 @@ hr{border: 3px solid;
       margin-top: 50px;
       margin: 0px;
 }
-.videoBG video{height: 500px;
+.videoBG video{height: 300px;
                width:100%;
                object-fit: cover;
                display: block;
@@ -778,5 +803,9 @@ hr{border: 3px solid;
                display: block;
                margin: auto; 
                margin-bottom: 50px;
+
+}
+iframe{width:100%;
+       margin-top: 100px;
 
 }
